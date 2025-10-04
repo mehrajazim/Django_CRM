@@ -96,7 +96,7 @@ crm_project/
 
 ## Quickstart
 ```bash
-git clone <YOUR-REPO-URL>.git
+git clone https://github.com/mehrajazim/Django_CRM.git
 cd crm_project
 python -m venv .venv
 source .venv/bin/activate   # Windows: .\.venv\Scripts\Activate.ps1
