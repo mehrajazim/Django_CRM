@@ -13,11 +13,6 @@ A simple, educational CRM built with Django.
 [![Watch the demo](demo.png)](https://youtu.be/KZn4ume3zZk)
 
 
-
-```
-
-```
-
 ## Django Apps
 - `admin`
 - `auth`
