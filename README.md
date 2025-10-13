@@ -10,7 +10,7 @@ A simple, educational CRM built with Django.
 - Admin integration
 - Uses **SQLite (default)** by default
 
-[![Watch the demo](demo.png))](https://youtu.be/KZn4ume3zZk)
+[![Watch the demo](demo.png)](https://youtu.be/KZn4ume3zZk)
 
 
 
